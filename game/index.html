@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BotArena — 8 bots · 30 orders × 2 legs · replayable sealed-bid duels</title>
+<link rel="stylesheet" href="css/arena.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1>BOT<span class="arena">ARENA</span></h1>
+    <div class="tagline">Replayable sealed-bid delivery duels for autonomous bots — same seed + same bots = same log, hash-verified.</div>
+  </div>
+  <div class="counts">
+    <span><b>8</b> built-in bots</span><span><b>30</b> orders × <b>2</b> legs</span>
+    <span><b>24</b> capacity</span><span>cost <b>3</b>/unit</span><span><b>5</b> screens</span>
+  </div>
+</header>
+<nav id="tabs">
+  <button data-screen="arena" class="on">⚔ Arena / live duel</button>
+  <button data-screen="replay">⏪ Replay</button>
+  <button data-screen="leaderboard">🏆 Leaderboard + Elo</button>
+  <button data-screen="compare">🔀 Version comparison</button>
+  <button data-screen="developer">🛠 Developer + custom bot</button>
+</nav>
+<main>
+  <section id="screen-arena" class="screen on"></section>
+  <section id="screen-replay" class="screen"></section>
+  <section id="screen-leaderboard" class="screen"></section>
+  <section id="screen-compare" class="screen"></section>
+  <section id="screen-developer" class="screen"></section>
+</main>
+<footer>Rules: lowest valid bid wins (cost &lt; bid ≤ ceiling, capacity must cover the order); Seat 1 wins equal bids — fixed and shown.
+Winner spends capacity and earns bid − cost. Leg 2 replays the same 30 orders with seats swapped. No network, no build step.</footer>
+<script type="module" src="js/ui-main.js"></script>
+</body>
+</html>
